@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent Car Samarinda — Sewa Mobil Lepas Kunci, Supir &amp; Antar Jemput Bandara</title>
+    <meta name="description" content="Sewa mobil terpercaya di Samarinda, Kalimantan Timur. Tersedia 14 unit armada terawat paket 12 Jam &amp; 24 Jam untuk Lepas Kunci, Dengan Supir, Antar Jemput Bandara APT Pranoto &amp; Sepinggan, serta rute IKN Nusantara.">
+
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Custom CSS Fallback agar warna & background tetap rapi -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #020617 0%, #0f172a 55%, #172554 100%);
+        }
+    </style>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-400 selection:text-slate-950">
+
+    <!-- ===================================================================== -->
+    <!-- 1. HEADER & NAVIGASI                                                  -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-slate-800" style="background-color: #020617;">
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+                    <a href="#layanan" class="hover:text-amber-400 transition-colors">Layanan</a>
+                    <a href="#armada" class="hover:text-amber-400 transition-colors">Armada</a>
+                    <a href="#estimasi" class="hover:text-amber-400 transition-colors">Estimasi</a>
+                    <a href="#kontak" class="hover:text-amber-400 transition-colors">Kontak</a>
+                </nav>
+
+                <!-- Tombol Cepat WA + Mobile Toggle -->
+                <div class="flex items-center gap-2.5">
+                    <button type="button" onclick="openGeneralWA()" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-emerald-600/20 transition-all active:scale-95">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Pesan via WA</span>
+                    </button>
+
+                    <button type="button" id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2">
+            <a href="#layanan" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-amber-400">Layanan</a>
+            <a href="#armada" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-amber-400">Armada</a>
+            <a href="#estimasi" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-amber-400">Estimasi</a>
+            <a href="#kontak" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-amber-400">Kontak</a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <section class="hero-bg relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white pt-10 pb-16 sm:pt-16 sm:pb-24">
+        <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                <!-- Left Copywriting -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 rounded-full bg-amber-400/10 border border-amber-400/30 px-3.5 py-1.5 text-xs font-semibold text-amber-300">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Ready 24 Jam &bull; Samarinda &amp; Kalimantan Timur</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                        Sewa Mobil Terpercaya di <span class="text-amber-400">Samarinda &amp; Kaltim</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Solusi armada bersih, terawat, dan tepat waktu untuk <strong class="text-white">Lepas Kunci</strong>, <strong class="text-white">Dengan Supir</strong>, serta antar jemput <strong class="text-white">Bandara APT Pranoto</strong> &amp; <strong class="text-white">Bandara SAMS Sepinggan Balikpapan</strong>. Melayani rute dinas ke <strong class="text-white">IKN Nusantara, Bontang, Sangatta &amp; Tenggarong</strong>.
+                    </p>
+
+                    <!-- Highlight Rute & Stats -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1">
+                        <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                            <p class="font-display text-xl font-extrabold text-amber-400">14 Unit</p>
+                            <p class="text-xs text-slate-300 mt-0.5">City Car s/d 4x4</p>
+                        </div>
+                        <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                            <p class="font-display text-xl font-extrabold text-amber-400">12 / 24 Jam</p>
+                            <p class="text-xs text-slate-300 mt-0.5">Pilihan Paket Fleksibel</p>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1 rounded-2xl bg-white/5 border border-white/10 p-3.5">
+                            <p class="font-display text-xl font-extrabold text-emerald-400">Resi Instan</p>
+                            <p class="text-xs text-slate-300 mt-0.5">Langsung Kirim ke WA</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <a href="#armada" class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm px-5 py-3.5 rounded-2xl shadow-lg shadow-amber-400/20 transition-all">
+                            <span>Lihat Katalog Armada</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#estimasi" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold text-sm px-5 py-3.5 rounded-2xl border border-white/15 transition-all">
+                            <i data-lucide="calculator" class="w-4 h-4 text-amber-400"></i>
+                            <span>Form Cepat &amp; Estimasi</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Hero Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-900/90 border border-slate-700/80 rounded-3xl p-6 sm:p-7 shadow-2xl">
+                        <div class="flex items-center justify-between mb-5">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Cakupan Wilayah</span>
+                                <h2 class="font-display text-xl font-extrabold text-white">Rute Favorit Kaltim</h2>
+                            </div>
+                            <div class="w-10 h-10 rounded-2xl bg-amber-400/10 text-amber-400 flex items-center justify-center">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-200">
+                            <li class="flex items-center justify-between bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                                <span class="flex items-center gap-2.5"><i data-lucide="plane-landing" class="w-4 h-4 text-amber-400"></i> Bandara APT Pranoto</span>
+                                <span class="text-[11px] font-bold text-emerald-400">Ready 24 Jam</span>
+                            </li>
+                            <li class="flex items-center justify-between bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                                <span class="flex items-center gap-2.5"><i data-lucide="plane-takeoff" class="w-4 h-4 text-amber-400"></i> Bandara SAMS Sepinggan</span>
+                                <span class="text-[11px] font-bold text-emerald-400">Balikpapan</span>
+                            </li>
+                            <li class="flex items-center justify-between bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                                <span class="flex items-center gap-2.5"><i data-lucide="building-2" class="w-4 h-4 text-amber-400"></i> IKN Nusantara (Sepaku)</span>
+                                <span class="text-[11px] font-bold text-amber-300">Rute Dinas</span>
+                            </li>
+                            <li class="flex items-center justify-between bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                                <span class="flex items-center gap-2.5"><i data-lucide="navigation" class="w-4 h-4 text-amber-400"></i> Bontang, Sangatta &amp; Tenggarong</span>
+                                <span class="text-[11px] font-bold text-slate-300">PP / Drop</span>
+                            </li>
+                        </ul>
+
+                        <button type="button" onclick="openGeneralWA()" class="mt-5 w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all active:scale-95">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Tanya Ketersediaan Unit via WA</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. 3 PILAR LAYANAN UTAMA                                              -->
+    <!-- ===================================================================== -->
+    <section id="layanan" class="py-14 sm:py-20 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Layanan Profesional</span>
+                <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">3 Pilar Layanan Utama</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Dirancang fleksibel untuk kebutuhan keluarga, wisatawan, tamu VIP, hingga operasional proyek dan perusahaan di Kalimantan Timur.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Pilar 1 -->
+                <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 hover:border-amber-400 hover:bg-white hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5">
+                            <i data-lucide="key-round" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-slate-900">Sewa Lepas Kunci</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Bebas berkendara dengan privasi penuh. Syarat mudah dan verifikasi cepat untuk warga Samarinda maupun tamu luar kota.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs font-medium text-slate-700">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Tersedia paket 12 Jam &amp; 24 Jam</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Syarat utama: E-KTP &amp; SIM A aktif</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Unit bersih, wangi &amp; rutin diservis</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectModeAndScroll('lepas')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition-colors">
+                        Lihat Tarif Lepas Kunci &rarr;
+                    </button>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 hover:border-amber-400 hover:bg-white hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-5">
+                            <i data-lucide="user-check" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-slate-900">Sewa Dengan Supir</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Perjalanan nyaman tanpa lelah bersama driver lokal berpengalaman yang menguasai rute dalam kota Samarinda, Kaltim &amp; IKN Nusantara.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs font-medium text-slate-700">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Rute Samarinda, IKN, Bontang, Sangatta, Tenggarong</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Driver ramah, rapi &amp; tepat waktu</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Tanpa ribet verifikasi lepas kunci</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectModeAndScroll('sopir')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition-colors">
+                        Lihat Tarif Dengan Supir &rarr;
+                    </button>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 hover:border-amber-400 hover:bg-white hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5">
+                            <i data-lucide="plane-takeoff" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-slate-900">Antar Jemput Bandara</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Layanan drop-off &amp; pick-up menyesuaikan jadwal penerbangan Anda agar selalu tepat waktu tanpa perlu antre transportasi umum.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs font-medium text-slate-700">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Bandara APT Pranoto Samarinda (AAP)</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Bandara SAMS Sepinggan Balikpapan (BPN)</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Driver standby sebelum pesawat mendarat</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="bookAirportWA()" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors">
+                        Pesan Antar Jemput Bandara &rarr;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. KATALOG LENGKAP 14 UNIT ARMADA                                     -->
+    <!-- ===================================================================== -->
+    <section id="armada" class="py-14 sm:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header & Toggle Mode -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Pricelist Lengkap</span>
+                    <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1.5">Katalog 14 Unit Armada</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                        Setiap mobil menampilkan tarif perbandingan <strong>12 Jam</strong> dan <strong>24 Jam</strong>. Klik tombol pesan untuk langsung membuat Resi Digital dan mengirimkannya ke WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Toggle Lepas Kunci vs Dengan Supir -->
+                <div class="bg-slate-200/80 p-1.5 rounded-2xl inline-flex self-start lg:self-end border border-slate-300/60">
+                    <button type="button" id="btn-mode-lepas" onclick="setPriceMode('lepas')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-slate-900 text-amber-400 shadow">
+                        Lepas Kunci
+                    </button>
+                    <button type="button" id="btn-mode-sopir" onclick="setPriceMode('sopir')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-700 hover:text-slate-900">
+                        Dengan Supir
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter Kategori & Pencarian -->
+            <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" data-cat="all" onclick="setCategory('all')" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white shadow-sm transition-all">
+                        Semua (15)
+                    </button>
+                    <button type="button" data-cat="city" onclick="setCategory('city')" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition-all">
+                        City Car
+                    </button>
+                    <button type="button" data-cat="mpv" onclick="setCategory('mpv')" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition-all">
+                        MPV Keluarga
+                    </button>
+                    <button type="button" data-cat="suv" onclick="setCategory('suv')" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition-all">
+                        SUV
+                    </button>
+                    <button type="button" data-cat="double_cabin" onclick="setCategory('double_cabin')" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition-all">
+                        Double Cabin
+                    </button>
+                </div>
+
+                <!-- Search Input -->
+                <div class="relative w-full md:w-72">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="fleet-search" oninput="renderFleet()" placeholder="Cari nama mobil..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-white text-xs sm:text-sm font-medium text-slate-800 focus:border-amber-500 focus:outline-none">
+                </div>
+            </div>
+
+            <!-- Grid Armada -->
+            <div id="fleet-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                <!-- Dirender otomatis oleh JavaScript -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="fleet-empty" class="hidden text-center py-14 bg-white rounded-3xl border border-slate-200 mt-4">
+                <i data-lucide="car" class="w-10 h-10 text-slate-300 mx-auto mb-2"></i>
+                <p class="font-bold text-slate-800">Unit mobil tidak ditemukan</p>
+                <p class="text-xs text-slate-500 mt-1">Coba kata kunci lain atau pilih kategori "Semua (15)".</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. KALKULATOR / FORM CEK ESTIMASI BIAYA & PEMESANAN CEPAT             -->
+    <!-- ===================================================================== -->
+    <section id="estimasi" class="py-14 sm:py-20 bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Simulasi &amp; Reservasi</span>
+                <h2 class="font-display text-2xl sm:text-4xl font-extrabold mt-2">Cek Estimasi Biaya &amp; Buat Resi</h2>
+                <p class="text-slate-300 text-sm sm:text-base mt-2">
+                    Isi detail rencana perjalanan Anda di bawah untuk melihat total estimasi dan langsung membuat resi digital siap kirim ke WhatsApp admin.
+                </p>
+            </div>
+
+            <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-9 shadow-2xl">
+                <form id="estimator-form" onsubmit="submitCalculatorReceipt(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Inputs (7 cols) -->
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-car" class="block text-xs font-bold text-slate-600 mb-1.5">Pilih Unit Mobil *</label>
+                                <select id="calc-car" onchange="calculateEstimate()" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                                    <!-- Diisi otomatis via JS -->
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-service" class="block text-xs font-bold text-slate-600 mb-1.5">Layanan *</label>
+                                <select id="calc-service" onchange="calculateEstimate()" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                                    <option value="lepas">Lepas Kunci</option>
+                                    <option value="sopir">Dengan Supir</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-duration" class="block text-xs font-bold text-slate-600 mb-1.5">Paket Durasi *</label>
+                                <select id="calc-duration" onchange="calculateEstimate()" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                                    <option value="12">Paket 12 Jam</option>
+                                    <option value="24" selected>Paket 24 Jam (Full Day)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-qty" class="block text-xs font-bold text-slate-600 mb-1.5">Jumlah Hari / Paket *</label>
+                                <input type="number" id="calc-qty" min="1" max="60" value="1" oninput="calculateEstimate()" required class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-name" class="block text-xs font-bold text-slate-600 mb-1.5">Nama Pemesan *</label>
+                                <input type="text" id="calc-name" required placeholder="Contoh: Andi Pratama" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                            </div>
+                            <div>
+                                <label for="calc-phone" class="block text-xs font-bold text-slate-600 mb-1.5">Nomor HP / WA Pemesan *</label>
+                                <input type="tel" id="calc-phone" required placeholder="Contoh: 0812xxxx" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="calc-date" class="block text-xs font-bold text-slate-600 mb-1.5">Tanggal Pakai *</label>
+                            <input type="date" id="calc-date" required class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-900 focus:border-amber-500 focus:bg-white focus:outline-none">
+                        </div>
+                    </div>
+
+                    <!-- Summary Panel (5 cols) -->
+                    <div class="lg:col-span-5 bg-slate-950 text-white rounded-2xl p-6 flex flex-col justify-between space-y-5">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Total Estimasi Biaya</span>
+                            <p id="calc-total" class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-1">Rp 325.000</p>
+                            <p id="calc-note" class="text-xs text-slate-400 mt-1.5">1 x Paket 24 Jam &bull; Lepas Kunci</p>
+                            <div id="calc-warning" class="hidden mt-3 rounded-xl bg-amber-500/15 border border-amber-400/30 p-2.5 text-[11px] text-amber-200">
+                                Unit ini khusus layanan <strong>Dengan Supir</strong>. Estimasi otomatis disesuaikan.
+                            </div>
+
+                            <div class="mt-4 pt-4 border-t border-slate-800 space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2">
+                                    <i data-lucide="info" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i>
+                                    <span>Harga belum termasuk BBM, tol, parkir, serta akomodasi luar kota untuk paket dengan supir.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-amber-400/20 flex items-center justify-center gap-2 transition-all active:scale-95">
+                            <i data-lucide="receipt" class="w-4 h-4"></i>
+                            <span>Buat Resi Pemesanan</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FOOTER LENGKAP                                                     -->
+    <!-- ===================================================================== -->
+    <footer id="kontak" class="bg-slate-950 text-slate-400 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+                <div>
+                    <div class="flex items-center gap-2.5 text-white font-display font-extrabold text-lg">
+                        <span class="w-8 h-8 rounded-lg bg-amber-400 text-slate-950 flex items-center justify-center">
+                            <i data-lucide="car-front" class="w-5 h-5"></i>
+                        </span>
+                        <span>Rent Car <span class="text-amber-400">Samarinda</span></span>
+                    </div>
+                    <p class="text-xs leading-relaxed mt-3 max-w-sm">
+                        Jasa rental mobil terpercaya di Kota Samarinda, Kalimantan Timur. Armada lengkap, tarif transparan 12 Jam &amp; 24 Jam, dan reservasi cepat via WhatsApp.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-3">Lokasi &amp; Area Layanan</h3>
+                    <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i> Samarinda, Kalimantan Timur</li>
+                        <li class="flex items-center gap-2"><i data-lucide="plane" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i> Bandara APT Pranoto &amp; SAMS Sepinggan</li>
+                        <li class="flex items-center gap-2"><i data-lucide="route" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i> Rute IKN Nusantara, Bontang, Sangatta &amp; Tenggarong</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-3">Hubungi Kami</h3>
+                    <p class="text-xs mb-3">Layanan pemesanan buka setiap hari (24 Jam):</p>
+                    <button type="button" onclick="openGeneralWA()" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Chat Admin via WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                <p>&copy; 2026 Rent Car Samarinda. Semua Hak Dilindungi.</p>
+                <p>Samarinda, Kalimantan Timur</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FLOATING WHATSAPP BUTTON                                           -->
+    <!-- ===================================================================== -->
+    <button type="button" onclick="openGeneralWA()" aria-label="Chat WhatsApp Rent Car Samarinda" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm px-4 py-3.5 rounded-full shadow-2xl shadow-emerald-950/60 transition-all hover:scale-105 active:scale-95">
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+        <span class="hidden sm:inline">Pesan via WA</span>
+    </button>
+
+    <!-- ===================================================================== -->
+    <!-- 6. MODAL / POPUP RESI DIGITAL PEMESANAN                               -->
+    <!-- ===================================================================== -->
+    <div id="receipt-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="receipt-modal-title">
+        <div class="bg-white text-slate-800 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden border border-slate-200 max-h-[92vh] flex flex-col">
+            <!-- Header Modal -->
+            <div class="bg-slate-950 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center">
+                        <i data-lucide="receipt" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 id="receipt-modal-title" class="font-display font-extrabold text-base leading-none">Resi Pemesanan Digital</h3>
+                        <span class="text-[11px] text-amber-400 font-semibold">Rent Car Samarinda</span>
+                    </div>
+                </div>
+                <button type="button" onclick="closeReceiptModal()" aria-label="Tutup Resi" class="p-2 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Isi Struk -->
+            <div class="p-6 overflow-y-auto space-y-4">
+                <div class="bg-slate-50 border border-dashed border-slate-300 rounded-2xl p-4 space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2.5">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Kode Booking</span>
+                        <span id="rc-code" class="font-mono text-xs font-extrabold text-slate-900 bg-amber-100 border border-amber-300 px-2.5 py-1 rounded-lg">RCS-20261217-0000</span>
+                    </div>
+
+                    <div class="space-y-2 text-xs sm:text-sm">
+                        <div class="flex justify-between gap-3">
+                            <span class="text-slate-500">Unit Mobil</span>
+                            <span id="rc-car" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                        <div class="flex justify-between gap-3">
+                            <span class="text-slate-500">Layanan</span>
+                            <span id="rc-service" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                        <div class="flex justify-between gap-3">
+                            <span class="text-slate-500">Durasi</span>
+                            <span id="rc-duration" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                        <div class="flex justify-between gap-3">
+                            <span class="text-slate-500">Tanggal Pakai</span>
+                            <span id="rc-date" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                        <div class="flex justify-between gap-3">
+                            <span class="text-slate-500">Nama Pemesan</span>
+                            <span id="rc-name" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                        <div id="rc-phone-row" class="hidden flex justify-between gap-3">
+                            <span class="text-slate-500">No. HP / WA</span>
+                            <span id="rc-phone" class="font-bold text-slate-900 text-right">-</span>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-slate-200 pt-3 flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-600">Total Estimasi</span>
+                        <span id="rc-total" class="font-display text-xl font-extrabold text-emerald-700">Rp 0</span>
+                    </div>
+                </div>
+
+                <!-- Notifikasi Copy -->
+                <div id="copy-feedback" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold px-3 py-2 text-center">
+                    Teks resi berhasil disalin ke clipboard!
+                </div>
+
+                <!-- Tombol Aksi Modal -->
+                <div class="space-y-2.5">
+                    <button type="button" onclick="sendReceiptToWA()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all active:scale-95">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Kirim Resi ke WhatsApp</span>
+                    </button>
+
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <button type="button" onclick="copyReceiptText()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-1.5 transition-colors">
+                            <i data-lucide="copy" class="w-4 h-4"></i>
+                            <span>Salin Teks Resi</span>
+                        </button>
+                        <button type="button" onclick="closeReceiptModal()" class="w-full bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold text-xs py-3 px-3 rounded-xl transition-colors">
+                            Tutup
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT LOGIC                                                      -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * =====================================================================
+         * 1. GANTI NOMOR WHATSAPP ADMIN DI SINI
+         * Format wajib: awali 62 (tanpa tanda +, spasi, atau tanda hubung)
+         * Contoh: "6281234567890"
+         * =====================================================================
+         */
+        const ADMIN_WHATSAPP = "6282111994377";
+
+        /**
+         * =====================================================================
+         * 2. GANTI PRICELIST 14 UNIT ARMADA DI SINI (12 JAM & 24 JAM)
+         * Aturan penulisan harga:
+         * - Tulis angka bulat saja tanpa titik/koma/Rp (contoh: 300000)
+         * - Jangan hapus tanda koma (,) di akhir baris
+         * - Isi `null` pada `lepas12` / `lepas24` jika mobil khusus dengan supir
+         * =====================================================================
+         */
+        const FLEET_DATA = [
+            {
+                id: "brio",
+                name: "Honda Brio",
+                category: "city",
+                categoryLabel: "City Car",
+                seats: "5 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin Irit",
+                lepas12: 300000,
+                lepas24: 400000,
+                sopir12: 450000,
+                sopir24: 550000,
+                image: "images/brio.png"
+            },
+            {
+                id: "ayla",
+                name: "Daihatsu Ayla",
+                category: "city",
+                categoryLabel: "City Car",
+                seats: "5 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Sangat Irit",
+                lepas12: 300000,
+                lepas24: 400000,
+                sopir12: 425000,
+                sopir24: 525000,
+                image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2023_Daihatsu_Ayla_1.2_R_ADS_CVT_%28Indonesia%29_front_view.jpg/800px-2023_Daihatsu_Ayla_1.2_R_ADS_CVT_%28Indonesia%29_front_view.jpg"
+            },
+            {
+                id: "agya",
+                name: "Toyota Agya",
+                category: "city",
+                categoryLabel: "City Car",
+                seats: "5 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Sangat Irit",
+                lepas12: 300000,
+                lepas24: 400000,
+                sopir12: 425000,
+                sopir24: 525000,
+                image: "images/agya.png"
+            },
+            {
+                id: "sigra",
+                name: "Daihatsu Sigra",
+                category: "mpv",
+                categoryLabel: "MPV Keluarga",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin Irit",
+                lepas12: 300000,
+                lepas24: 400000,
+                sopir12: 475000,
+                sopir24: 575000,
+                image: "images/sigra.png"
+            },
+            {
+                id: "avanza",
+                name: "Toyota Avanza",
+                category: "mpv",
+                categoryLabel: "MPV Keluarga",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin",
+                lepas12: 400000,
+                lepas24: 500000,
+                sopir12: 525000,
+                sopir24: 650000,
+                image: "images/avanza.png"
+            },
+            {
+                id: "xenia",
+                name: "Daihatsu Xenia",
+                category: "mpv",
+                categoryLabel: "MPV Keluarga",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin",
+                lepas12: 400000,
+                lepas24: 500000,
+                sopir12: 525000,
+                sopir24: 650000,
+                image: "images/xenia.png"
+            },
+            {
+                id: "innova",
+                name: "Toyota Innova Reborn",
+                category: "mpv",
+                categoryLabel: "MPV Keluarga",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Diesel / Bensin",
+                lepas12: 500000,
+                lepas24: 600000,
+                sopir12: 725000,
+                sopir24: 900000,
+                image: "images/innova.png"
+            },
+            {
+                id: "zenix",
+                name: "Toyota Kijang Innova Zenix",
+                category: "mpv",
+                categoryLabel: "MPV Keluarga",
+                seats: "7 Kursi",
+                trans: "Matic CVT",
+                fuel: "Bensin / Hybrid",
+                lepas12: 650000,
+                lepas24: 900000,
+                sopir12: 900000,
+                sopir24: 1100000,
+                image: "images/zenix.png"
+            },
+            {
+                id: "terios",
+                name: "Daihatsu Terios",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin",
+                lepas12: 400000,
+                lepas24: 500000,
+                sopir12: 575000,
+                sopir24: 700000,
+                image: "images/terios.png"
+            },
+            {
+                id: "rush",
+                name: "Toyota Rush",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "7 Kursi",
+                trans: "Manual / Matic",
+                fuel: "Bensin",
+                lepas12: 400000,
+                lepas24: 500000,
+                sopir12: 575000,
+                sopir24: 700000,
+                image: "images/rush.png"
+            },
+            {
+                id: "rocky",
+                name: "Daihatsu Rocky",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "5 Kursi",
+                trans: "Matic CVT",
+                fuel: "Turbo / Bensin",
+                lepas12: 350000,
+                lepas24: 450000,
+                sopir12: 550000,
+                sopir24: 675000,
+                image: "images/rocky.png"
+            },
+            {
+                id: "hrv",
+                name: "Honda HR-V",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "5 Kursi",
+                trans: "Matic CVT",
+                fuel: "Bensin",
+                lepas12: 475000,
+                lepas24: 600000,
+                sopir12: 700000,
+                sopir24: 850000,
+                image: "images/hrv.png"
+            },
+            {
+                id: "fortuner",
+                name: "Toyota Fortuner",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "7 Kursi",
+                trans: "Matic",
+                fuel: "Diesel",
+                lepas12: null,
+                lepas24: null,
+                sopir12: null,
+                sopir24: null,
+                image: "images/fortuner.png"
+            },
+            {
+                id: "pajero",
+                name: "Mitsubishi Pajero Sport",
+                category: "suv",
+                categoryLabel: "SUV",
+                seats: "7 Kursi",
+                trans: "Matic",
+                fuel: "Diesel",
+                lepas12: null,
+                lepas24: null,
+                sopir12: null,
+                sopir24: null,
+                image: "images/pajero.png"
+            },
+            {
+                id: "hilux",
+                name: "Toyota Hilux Double Cabin 4x4",
+                category: "double_cabin",
+                categoryLabel: "Double Cabin",
+                seats: "5 Kursi + Bak",
+                trans: "Manual / Matic",
+                fuel: "Diesel 4x4",
+                lepas12: null,
+                lepas24: null,
+                sopir12: null,
+                sopir24: null,
+                image: "images/hilux.webp"
+            }
+        ];
+
+        // State Aplikasi
+        let currentCategory = "all";
+        let currentPriceMode = "lepas"; // 'lepas' | 'sopir'
+        let currentReceiptText = "";
+
+        // Format Rupiah
+        function formatRupiah(amount) {
+            if (typeof amount !== "number" || isNaN(amount)) return "Hubungi Admin";
+            return new Intl.NumberFormat("id-ID", {
+                style: "currency",
+                currency: "IDR",
+                maximumFractionDigits: 0
+            }).format(amount);
+        }
+
+        // Render ulang Lucide Icons dengan aman
+        function refreshIcons() {
+            try {
+                if (window.lucide && typeof window.lucide.createIcons === "function") {
+                    window.lucide.createIcons();
+                }
+            } catch (e) {
+                console.warn("Lucide icon skipped:", e);
+            }
+        }
+
+        // Generate Kode Booking: RCS-YYYYMMDD-XXXX
+        function generateBookingCode() {
+            const now = new Date();
+            const y = now.getFullYear();
+            const m = String(now.getMonth() + 1).padStart(2, "0");
+            const d = String(now.getDate()).padStart(2, "0");
+            const rand = Math.floor(1000 + Math.random() * 9000);
+            return `RCS-${y}${m}${d}-${rand}`;
+        }
+
+        // Buka WhatsApp Umum
+        function openGeneralWA() {
+            const text = "Halo Admin *Rent Car Samarinda*, saya ingin menanyakan ketersediaan unit mobil & tarif sewanya. Terima kasih.";
+            window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+        }
+
+        // Buka WhatsApp Antar Jemput Bandara
+        function bookAirportWA() {
+            const text = "Halo Admin *Rent Car Samarinda*, saya ingin memesan layanan *Antar Jemput Bandara* (APT Pranoto / SAMS Sepinggan). Mohon info unit tersedia & tarifnya.";
+            window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+        }
+
+        // Toggle Mode Layanan
+        function setPriceMode(mode) {
+            currentPriceMode = mode;
+            const btnLepas = document.getElementById("btn-mode-lepas");
+            const btnSopir = document.getElementById("btn-mode-sopir");
+            if (btnLepas && btnSopir) {
+                if (mode === "lepas") {
+                    btnLepas.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-slate-900 text-amber-400 shadow";
+                    btnSopir.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-700 hover:text-slate-900";
+                } else {
+                    btnSopir.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-slate-900 text-amber-400 shadow";
+                    btnLepas.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-700 hover:text-slate-900";
+                }
+            }
+            renderFleet();
+        }
+
+        function selectModeAndScroll(mode) {
+            setPriceMode(mode);
+            const el = document.getElementById("armada");
+            if (el) el.scrollIntoView({ behavior: "smooth" });
+        }
+
+        // Fallback SVG aman jika gambar gagal dimuat (tampilan rapi sesuai warna tema)
+        function getFallbackImage(carName) {
+            return `https://placehold.co/800x480/0f172a/fbbf24?text=${encodeURIComponent(carName)}`;
+        }
+
+        // Banner visual berwarna per kategori agar pasti tampil tanpa terblokir
+        function getCategoryBanner(car) {
+            const palettes = {
+                city: { bg: "1d4ed8", text: "ffffff" },
+                mpv: { bg: "0f172a", text: "fbbf24" },
+                suv: { bg: "047857", text: "ffffff" },
+                double_cabin: { bg: "b45309", text: "ffffff" }
+            };
+            const p = palettes[car.category] || { bg: "0f172a", text: "fbbf24" };
+            return `https://placehold.co/800x480/${p.bg}/${p.text}?text=${encodeURIComponent(car.name)}`;
+        }
+
+        // Render Katalog 14 Unit Armada
+        function renderFleet() {
+            const grid = document.getElementById("fleet-grid");
+            const emptyState = document.getElementById("fleet-empty");
+            const searchEl = document.getElementById("fleet-search");
+            if (!grid) return;
+
+            const keyword = searchEl ? searchEl.value.trim().toLowerCase() : "";
+
+            const filtered = FLEET_DATA.filter(car => {
+                const matchCat = currentCategory === "all" || car.category === currentCategory;
+                const matchSearch = car.name.toLowerCase().includes(keyword) || car.categoryLabel.toLowerCase().includes(keyword);
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                if (emptyState) emptyState.classList.remove("hidden");
+                return;
+            }
+            if (emptyState) emptyState.classList.add("hidden");
+
+            grid.innerHTML = filtered.map(car => {
+                const isLepas = currentPriceMode === "lepas";
+                const price12 = isLepas ? car.lepas12 : car.sopir12;
+                const price24 = isLepas ? car.lepas24 : car.sopir24;
+                const isDriverOnly = isLepas && (price12 === null || price24 === null);
+
+                const effectiveMode = isDriverOnly ? "sopir" : currentPriceMode;
+                const display12 = isDriverOnly ? car.sopir12 : price12;
+                const display24 = isDriverOnly ? car.sopir24 : price24;
+                const safeBanner = getCategoryBanner(car);
+                const imgSrc = (car.image && car.image.startsWith("images/")) ? car.image : safeBanner;
+
+                return `
+                    <article class="bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between">
+                        <div>
+                            <!-- Foto Mobil -->
+                            <div class="relative h-44 bg-white overflow-hidden">
+                                <img src="${imgSrc}" alt="${car.name}" loading="lazy"
+                                     onerror="this.onerror=null;this.src='${safeBanner}';"
+                                     class="w-full h-full object-contain p-2 bg-slate-100">
+                                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+                                <span class="absolute top-3 left-3 text-[10px] font-bold uppercase tracking-wider bg-slate-950/80 text-white backdrop-blur-sm px-2.5 py-1 rounded-lg">
+                                    ${car.categoryLabel}
+                                </span>
+                                ${isDriverOnly ? `
+                                    <span class="absolute top-3 right-3 text-[10px] font-extrabold uppercase bg-amber-400 text-slate-950 px-2.5 py-1 rounded-lg shadow">
+                                        Khusus Supir
+                                    </span>
+                                ` : ""}
+                                <h3 class="absolute bottom-3 left-4 right-4 font-display text-lg font-extrabold text-white leading-tight drop-shadow">
+                                    ${car.name}
+                                </h3>
+                            </div>
+
+                            <!-- Info Singkat -->
+                            <div class="p-4 pb-2">
+                                <div class="flex items-center justify-between text-[11px] font-medium text-slate-600 bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
+                                    <span class="flex items-center gap-1"><i data-lucide="users" class="w-3.5 h-3.5 text-slate-400"></i> ${car.seats}</span>
+                                    <span class="flex items-center gap-1"><i data-lucide="settings-2" class="w-3.5 h-3.5 text-slate-400"></i> ${car.trans}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Perbandingan Harga 12 Jam & 24 Jam + Tombol Pesan -->
+                        <div class="p-4 pt-1 space-y-3">
+                            <div>
+                                <span class="text-[11px] font-semibold text-slate-400 block mb-1.5">
+                                    ${isDriverOnly ? "Tarif Khusus Dengan Supir:" : `Tarif ${isLepas ? "Lepas Kunci" : "Dengan Supir"}:`}
+                                </span>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                                        <span class="text-[10px] font-bold uppercase text-slate-500 block">12 Jam</span>
+                                        <span class="font-display text-sm font-extrabold text-slate-900 block mt-0.5">${formatRupiah(display12)}</span>
+                                    </div>
+                                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5">
+                                        <span class="text-[10px] font-bold uppercase text-amber-700 block">24 Jam</span>
+                                        <span class="font-display text-sm font-extrabold text-slate-900 block mt-0.5">${formatRupiah(display24)}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openReceiptFromCard('${car.id}', '12', '${effectiveMode}')" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-2 rounded-xl shadow-sm transition-all active:scale-95">
+                                    Pesan 12 Jam
+                                </button>
+                                <button type="button" onclick="openReceiptFromCard('${car.id}', '24', '${effectiveMode}')" class="bg-slate-900 hover:bg-slate-800 text-amber-400 text-xs font-bold py-2.5 px-2 rounded-xl shadow-sm transition-all active:scale-95">
+                                    Pesan 24 Jam
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+
+            refreshIcons();
+        }
+
+        // Isi Dropdown Mobil pada Kalkulator
+        function populateCalculatorDropdown() {
+            const select = document.getElementById("calc-car");
+            if (!select) return;
+            select.innerHTML = FLEET_DATA.map(car =>
+                `<option value="${car.id}">${car.name} (${car.categoryLabel})</option>`
+            ).join("");
+        }
+
+        // Hitung Estimasi Biaya Kalkulator
+        function calculateEstimate() {
+            const carEl = document.getElementById("calc-car");
+            const serviceEl = document.getElementById("calc-service");
+            const durationEl = document.getElementById("calc-duration");
+            const qtyEl = document.getElementById("calc-qty");
+            const totalEl = document.getElementById("calc-total");
+            const noteEl = document.getElementById("calc-note");
+            const warnEl = document.getElementById("calc-warning");
+            if (!carEl || !serviceEl || !durationEl || !qtyEl || !totalEl || !noteEl) return;
+
+            const car = FLEET_DATA.find(c => c.id === carEl.value) || FLEET_DATA[0];
+            const service = serviceEl.value; // 'lepas' | 'sopir'
+            const duration = durationEl.value; // '12' | '24'
+            const qty = Math.max(1, parseInt(qtyEl.value, 10) || 1);
+
+            const isDriverOnly = service === "lepas" && (car.lepas12 === null || car.lepas24 === null);
+            const activeService = isDriverOnly ? "sopir" : service;
+
+            if (warnEl) {
+                warnEl.classList.toggle("hidden", !isDriverOnly);
+            }
+
+            const unitRate = activeService === "lepas"
+                ? (duration === "12" ? car.lepas12 : car.lepas24)
+                : (duration === "12" ? car.sopir12 : car.sopir24);
+
+            if (typeof unitRate !== "number") {
+                totalEl.textContent = "Tanya Admin";
+                noteEl.textContent = `${qty} x Paket ${duration} Jam • Harga dikonfirmasi via WA`;
+                return;
+            }
+
+            const total = unitRate * qty;
+            totalEl.textContent = formatRupiah(total);
+            noteEl.textContent = `${qty} x Paket ${duration} Jam • ${activeService === "lepas" ? "Lepas Kunci" : "Dengan Supir"}`;
+        }
+
+        // Tampilkan Modal Resi Digital
+        function showReceiptModal(data) {
+            const code = generateBookingCode();
+            const serviceText = data.service === "lepas" ? "Lepas Kunci" : "Dengan Supir";
+            const durationText = data.qty > 1
+                ? `${data.qty} x Paket ${data.duration} Jam`
+                : `Paket ${data.duration} Jam`;
+
+            document.getElementById("rc-code").textContent = code;
+            document.getElementById("rc-car").textContent = data.carName;
+            document.getElementById("rc-service").textContent = serviceText;
+            document.getElementById("rc-duration").textContent = durationText;
+            document.getElementById("rc-date").textContent = data.date || "Konfirmasi via WA";
+            document.getElementById("rc-name").textContent = data.name || "Konfirmasi via WA";
+            document.getElementById("rc-total").textContent = formatRupiah(data.total);
+
+            const phoneRow = document.getElementById("rc-phone-row");
+            const phoneVal = document.getElementById("rc-phone");
+            if (data.phone) {
+                phoneVal.textContent = data.phone;
+                phoneRow.classList.remove("hidden");
+            } else {
+                phoneRow.classList.add("hidden");
+            }
+
+            // Format Teks Struk WhatsApp yang Rapi
+            currentReceiptText = [
+                `*RESI PEMESANAN — RENT CAR SAMARINDA*`,
+                `━━━━━━━━━━━━━━━━━━━━`,
+                `• *Kode Booking:* ${code}`,
+                `• *Unit Mobil:* ${data.carName}`,
+                `• *Layanan:* ${serviceText}`,
+                `• *Durasi:* ${durationText}`,
+                `• *Tanggal Pakai:* ${data.date || "Konfirmasi via WA"}`,
+                `• *Nama Pemesan:* ${data.name || "Konfirmasi via WA"}`,
+                data.phone ? `• *No. HP/WA:* ${data.phone}` : null,
+                `━━━━━━━━━━━━━━━━━━━━`,
+                `• *Total Estimasi:* *${formatRupiah(data.total)}*`,
+                `━━━━━━━━━━━━━━━━━━━━`,
+                `Halo Admin, mohon konfirmasi ketersediaan unit untuk kode booking di atas. Terima kasih.`
+            ].filter(Boolean).join("\n");
+
+            document.getElementById("copy-feedback").classList.add("hidden");
+            document.getElementById("receipt-modal").classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+            refreshIcons();
+        }
+
+        // Buka Resi dari Kartu Mobil
+        function openReceiptFromCard(carId, durationHours, mode) {
+            const car = FLEET_DATA.find(c => c.id === carId);
+            if (!car) return;
+
+            const isDriverOnly = mode === "lepas" && (car.lepas12 === null || car.lepas24 === null);
+            const activeMode = isDriverOnly ? "sopir" : mode;
+            const rate = activeMode === "lepas"
+                ? (durationHours === "12" ? car.lepas12 : car.lepas24)
+                : (durationHours === "12" ? car.sopir12 : car.sopir24);
+
+            showReceiptModal({
+                carName: car.name,
+                service: activeMode,
+                duration: durationHours,
+                qty: 1,
+                date: "Akan dikonfirmasi via WA",
+                name: "Pelanggan Website",
+                phone: "",
+                total: typeof rate === "number" ? rate : null
+            });
+        }
+
+        // Buka Resi dari Form Kalkulator
+        function submitCalculatorReceipt(event) {
+            event.preventDefault();
+            const car = FLEET_DATA.find(c => c.id === document.getElementById("calc-car").value) || FLEET_DATA[0];
+            const service = document.getElementById("calc-service").value;
+            const duration = document.getElementById("calc-duration").value;
+            const qty = Math.max(1, parseInt(document.getElementById("calc-qty").value, 10) || 1);
+            const name = document.getElementById("calc-name").value.trim();
+            const phone = document.getElementById("calc-phone").value.trim();
+            const date = document.getElementById("calc-date").value;
+
+            const isDriverOnly = service === "lepas" && (car.lepas12 === null || car.lepas24 === null);
+            const activeService = isDriverOnly ? "sopir" : service;
+            const rate = activeService === "lepas"
+                ? (duration === "12" ? car.lepas12 : car.lepas24)
+                : (duration === "12" ? car.sopir12 : car.sopir24);
+
+            showReceiptModal({
+                carName: car.name,
+                service: activeService,
+                duration: duration,
+                qty: qty,
+                date: date,
+                name: name,
+                phone: phone,
+                total: typeof rate === "number" ? rate * qty : null
+            });
+        }
+
+        // Tutup Modal Resi
+        function closeReceiptModal() {
+            document.getElementById("receipt-modal").classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        // Kirim Resi ke WhatsApp Admin
+        function sendReceiptToWA() {
+            const url = `https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(currentReceiptText)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+
+        // Salin Teks Resi ke Clipboard (aman untuk iframe & browser)
+        function copyReceiptText() {
+            const feedback = document.getElementById("copy-feedback");
+            try {
+                const textarea = document.createElement("textarea");
+                textarea.value = currentReceiptText;
+                textarea.style.position = "fixed";
+                textarea.style.opacity = "0";
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand("copy");
+                document.body.removeChild(textarea);
+
+                if (feedback) {
+                    feedback.classList.remove("hidden");
+                    setTimeout(() => feedback.classList.add("hidden"), 2500);
+                }
+            } catch (err) {
+                console.error("Gagal menyalin teks resi:", err);
+            }
+        }
+
+        // Inisialisasi Halaman
+        document.addEventListener("DOMContentLoaded", () => {
+            populateCalculatorDropdown();
+            renderFleet();
+            calculateEstimate();
+
+            // Set default tanggal besok pada kalkulator
+            const calcDate = document.getElementById("calc-date");
+            if (calcDate) {
+                const tomorrow = new Date();
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                calcDate.value = tomorrow.toISOString().split("T")[0];
+            }
+
+            // Mobile menu toggle
+            const mobileBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener("click", () => {
+                    mobileMenu.classList.toggle("hidden");
+                });
+                document.querySelectorAll(".mobile-nav-link").forEach(link => {
+                    link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+                });
+            }
+
+            // Tutup modal jika klik di luar kotak resi
+            const modal = document.getElementById("receipt-modal");
+            if (modal) {
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) closeReceiptModal();
+                });
+            }
+
+            refreshIcons();
+        });
+    </script>
+</body>
+</html>
